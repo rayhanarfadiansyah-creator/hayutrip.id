@@ -1,0 +1,121 @@
+.registration {
+    display: flex;
+    justify-content: flex-end;  
+    align-items: center;
+    min-height: 120vh;
+    background-image: url("../asset/img/logregv2.jpg"); 
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-right: 50px;  
+}
+
+.registration-box {
+    display: flex;
+    flex-direction: column;
+    width: 440px;
+    height: auto; 
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1); 
+    border-radius: 10px; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+    margin-right: 50px;
+}
+
+.registration-header {
+    text-align: center;
+    margin: 20px 0 40px 0;
+}
+
+.registration-header header {
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.registration-box .input-field {
+    width: 90%;
+    height: 65px;
+    font-size: 17px;
+    padding: 0 25px;
+    margin-bottom: 25px;
+    border-radius: 35px;
+    border: none;
+    box-shadow: 0px 5px 10px rgba(91, 29, 236, 0.05);
+    outline: none;
+    transition: 0.3s;
+    background-color: cornflowerblue;
+    color: rgb(255, 255, 255);
+}
+
+.registration-box .input-field::placeholder {
+    color: rgb(255, 255, 255);
+}
+
+.registration-box .input-field:focus {
+    transform: scale(1.05);
+    box-shadow: 0px 5px 15px rgba(91, 29, 236, 0.2);
+}
+
+.terms {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.terms section {
+    display: flex;
+    align-items: center;
+}
+
+.terms #terms {
+    margin-right: 10px;
+}
+
+.terms a {
+    color: blue;
+    text-decoration: none;
+}
+
+.terms a:hover {
+    text-decoration: underline;
+}
+
+.registration .input-submit {
+    position: relative;
+    text-align: center;
+}
+
+.registration .submit-btn {
+    width: 100%;
+    height: 70px;
+    background: cornflowerblue;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 18px;
+    color: white;
+}
+
+.registration .submit-btn:hover {
+    background: blue;
+    transform: scale(1.05);
+}
+
+.registration .sign-up-link {
+    text-align: center;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.registration .sign-up-link a {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.registration .sign-up-link p {
+    color: #fff7f7;
+}

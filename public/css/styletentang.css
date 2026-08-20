@@ -1,0 +1,26 @@
+.tentang h3 img {
+    max-width: 100px;
+    height: 150%;
+    object-fit: cover;
+}
+
+body {
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column;
+}
+
+.tentang p {
+    color: black;
+    word-spacing: 2px;
+    line-height: 25px;
+    margin: 100px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+}

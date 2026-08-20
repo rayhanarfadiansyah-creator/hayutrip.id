@@ -1,0 +1,220 @@
+.payment{
+    background:#cfe6ff;
+    min-height:100vh;
+    padding:60px 20px;
+}
+
+.payment h2{
+    text-align:center;
+    font-size:42px;
+    color:#fff;
+    background:cornflowerblue;
+    padding:18px;
+    border-radius:10px;
+    margin-bottom:40px;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.payment-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.payment .left{
+    flex:2;
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.payment .right{
+    flex:1;
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+    position:sticky;
+    top:20px;
+}
+
+/* =========================
+   JUDUL CARD
+========================= */
+
+.payment .left h3,
+.payment .right h3{
+    background:cornflowerblue;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:25px;
+    font-size:24px;
+}
+
+/* =========================
+   BANK
+========================= */
+
+.bank{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    background:#f5f8ff;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:25px;
+    transition:.3s;
+}
+
+.bank:hover{
+    background:#e7f0ff;
+}
+
+.bank i{
+    font-size:42px;
+    color:cornflowerblue;
+}
+
+.bank h4{
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.bank p{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.bank small{
+    color:#666;
+}
+
+/* =========================
+   FILE
+========================= */
+
+.payment input[type=file]{
+    width:100%;
+    padding:15px;
+    border:2px dashed cornflowerblue;
+    border-radius:12px;
+    margin:20px 0 30px;
+    background:#fff;
+    cursor:pointer;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.pay-btn{
+    width:100%;
+    padding:18px;
+    background:cornflowerblue;
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.pay-btn:hover{
+    background:royalblue;
+}
+
+/* =========================
+   TABEL RINGKASAN
+========================= */
+
+.payment .right table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.payment .right tr{
+    border-bottom:1px solid #ececec;
+}
+
+.payment .right td{
+    padding:16px 10px;
+    font-size:17px;
+}
+
+.payment .right td:first-child{
+    width:38%;
+    color:#555;
+    font-weight:600;
+}
+
+.payment .right td:last-child{
+    width:62%;
+    text-align:left;
+    color:#111;
+    font-weight:700;
+    padding-left:20px;
+    word-break:break-word;
+}
+
+/* =========================
+   TOTAL
+========================= */
+
+.total{
+    margin-top:30px;
+    background:#edf4ff;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+}
+
+.total p{
+    color:#666;
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.total h1{
+    color:cornflowerblue;
+    font-size:42px;
+    font-weight:bold;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .payment-container{
+        flex-direction:column;
+    }
+
+    .payment .left,
+    .payment .right{
+        width:100%;
+        position:static;
+    }
+
+    .payment .right td:first-child{
+        width:40%;
+    }
+
+    .payment .right td:last-child{
+        width:60%;
+    }
+
+}

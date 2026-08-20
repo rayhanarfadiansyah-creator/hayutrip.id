@@ -1,0 +1,155 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef5ff;
+    display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:cornflowerblue;
+    position:fixed;
+    left:0;
+    top:0;
+    padding:30px 20px;
+    display:flex;
+    flex-direction:column;
+    box-shadow:3px 0 15px rgba(0,0,0,.15);
+}
+
+.sidebar h2{
+    color:#fff;
+    text-align:center;
+    margin-bottom:35px;
+    font-size:32px;
+}
+
+.sidebar a{
+    color:#fff;
+    text-decoration:none;
+    padding:14px 18px;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active{
+    background:rgba(255,255,255,.2);
+}
+
+.container{
+    flex:1;
+    margin-left:260px;
+    padding:40px;
+}
+
+.container h2{
+    color:cornflowerblue;
+    margin-bottom:25px;
+    font-size:38px;
+}
+
+
+.btn-add{
+    display:inline-block;
+    background:cornflowerblue;
+    color:#fff;
+    padding:12px 20px;
+    border-radius:8px;
+    text-decoration:none;
+    margin-bottom:20px;
+}
+
+.btn-add:hover{
+    background:royalblue;
+}
+
+table{
+    width:100%;
+    background:#fff;
+    border-collapse:collapse;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+thead{
+    background:cornflowerblue;
+    color:#fff;
+}
+
+th,
+td{
+    padding:18px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+tbody tr:hover{
+    background:#f5f9ff;
+}
+
+
+.btn-edit,
+.btn-delete{
+    display:inline-block;
+    padding:8px 15px;
+    color:#fff;
+    text-decoration:none;
+    border-radius:6px;
+    transition:.3s;
+}
+
+.btn-edit{
+    background:#2196F3;
+}
+
+.btn-edit:hover{
+    background:#1976d2;
+}
+
+.btn-delete{
+    background:#F44336;
+}
+
+.btn-delete:hover{
+    background:#d32f2f;
+}
+
+
+
+@media(max-width:900px){
+
+body{
+    display:block;
+}
+
+.sidebar{
+    position:relative;
+    width:100%;
+    height:auto;
+}
+
+.container{
+    margin-left:0;
+    padding:20px;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+}

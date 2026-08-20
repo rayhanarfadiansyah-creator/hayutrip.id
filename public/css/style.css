@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* CONTAINER */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.container::after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+/* MEDSOS */
+.medsos {
+    padding: 8px 0;
+    background-color: cornflowerblue;
+}
+
+.medsos ul li {
+    display: inline-block;
+    color: #ffffff;
+    margin-right: 10px;
+}
+
+/* HEADER */
+header {
+    background-color: #ffffff;
+}
+
+header h1 {
+    float: left;
+    padding: 15px 0;
+    color: cornflowerblue;
+}
+
+header ul {
+    float: right;
+}
+
+header ul li {
+    display: inline-block;
+}
+
+header ul li a {
+    display: inline-block;
+    padding: 25px 20px;
+    transition: 0.3s;
+}
+
+header ul li a:hover {
+    background-color: cornflowerblue;
+    color: #ffffff;
+}
+
+.active {
+    background-color: cornflowerblue;
+    color: #ffffff;
+}
+
+/* BANNER */
+.banner {
+    width: 100%;
+    height: 100vh;
+    background-image: url("berandabaru2.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    margin-top: 20px;
+}
+
+.banner::after {
+    content: '';
+    display: block;
+    position: absolute;
+    inset: 0;
+}
+
+/* SECTION */
+section h3 {
+    text-align: center;
+    padding: 15px 0;
+    background-color: cornflowerblue;
+    margin: 15px;
+    color: #ffffff;
+    font-size: 30px;
+}
+
+/* DESTINASI */
+.destinasi {
+    min-height: 80vh;
+    background: #ffffff;
+    padding: 30px 20px;
+    position: relative;
+}
+
+.destinasi h3 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* FOTO */
+.foto {
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.foto img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.foto span {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* FOTO 2 */
+.foto2 {
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+/* PRICE */
+.price {
+    min-height: 80vh;
+    background: #ffffff;
+    padding: 50px 20px;
+    position: relative;
+}
+
+footer {
+    padding: 30px 0;
+    background-color: #333333;
+    color: #ffffff;
+    text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 90%;
+    }
+
+    header h1 {
+        float: none;
+        text-align: center;
+    }
+
+    header ul {
+        float: none;
+        text-align: center;
+    }
+
+    header ul li {
+        display: block;
+    }
+
+    header ul li a {
+        padding: 15px;
+        display: block;
+    }
+
+    section h3 {
+        font-size: 24px;
+    }
+
+    .banner {
+        height: 50vh;
+    }
+
+    .foto img {
+        width: 100%;
+        height: auto;
+    }
+
+    footer {
+        text-align: center;
+    }
+}
